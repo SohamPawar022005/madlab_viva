@@ -1,0 +1,30 @@
+   {
+"name": "ShopEasy",
+"short_name": "Shopsy",
+"start_url": "http://127.0.0.1:5500/index.html",
+"display": "standalone",
+"background_color": "#ffffff",
+"theme_color": "#0d6efd",
+"description": "E-commerce Flutter PWA",
+"orintation": "portrait" 
+   } "icons:"[{
+    "src":"/home/apsit/Desktop/PWA-EXPERIMENT /icons/Icon-192.png",
+    "sizes":"192x192",
+    "type":"image/png"
+    },{
+    "src":"/home/apsit/Desktop/PWA-EXPERIMENT /icons/Icon-512.png",
+    "sizes":"512x512",
+    "type":"image/png"
+   }]
+
+    ]
+   ]
+   "icons:"[{
+    "src":"/home/apsit/Desktop/PWA-EXPERIMENT /icons/Icon-192.png",
+    "sizes":"192x192",
+    "type":"image/png"
+    },{
+    "src":"/home/apsit/Desktop/PWA-EXPERIMENT /icons/Icon-512.png",
+    "sizes":"512x512",
+    "type":"image/png"
+   }]
